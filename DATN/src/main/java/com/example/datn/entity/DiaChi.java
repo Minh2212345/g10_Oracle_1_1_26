@@ -10,7 +10,8 @@ import lombok.Setter;
 @Getter @Setter
 public class DiaChi {
     @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.SEQUENCE, generator = "dia_chi_id_seq")
+    @SequenceGenerator(name = "dia_chi_id_seq", sequenceName = "DIA_CHI_ID_SEQ", allocationSize = 1)
     private Integer id;
 
     @Column(name = "id_khach_hang")

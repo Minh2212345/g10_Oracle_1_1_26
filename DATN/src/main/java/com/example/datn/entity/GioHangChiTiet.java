@@ -15,7 +15,7 @@ public class GioHangChiTiet {
     @Column(name = "id_khach_hang")
     private Integer idKhachHang;
 
-    @Column(name = "id_ao_chi_tiet")
+    @Column(name = "id_san_pham_chi_tiet")
     private Integer idAoChiTiet;
 
     @Column(name = "so_luong")

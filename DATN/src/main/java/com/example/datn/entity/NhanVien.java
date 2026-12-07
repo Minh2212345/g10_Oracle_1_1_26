@@ -1,5 +1,6 @@
 package com.example.datn.entity;
 
+import com.example.datn.config.IsoLocalDateStringConverter;
 import jakarta.persistence.*;
 import lombok.Getter;
 import lombok.Setter;
@@ -27,6 +28,7 @@ public class NhanVien {
     @Column(name = "gioi_tinh")
     private String gioiTinh;
 
+    @Convert(converter = IsoLocalDateStringConverter.class)
     @Column(name = "ngay_sinh")
     private LocalDate ngaySinh;
 

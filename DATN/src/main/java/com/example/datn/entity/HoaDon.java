@@ -72,7 +72,14 @@ public class HoaDon {
     @Column(name = "trang_thai")
     private String trangThai;
 
-    // Database tự điền (DEFAULT SYSDATETIME)
-    @Column(name = "ngay_tao", insertable = false, updatable = false)
+    // HOA_DON.NGAY_TAO tren Oracle khong co DEFAULT, khac KHACH_HANG
+    @Column(name = "ngay_tao", updatable = false)
     private LocalDateTime ngayTao;
+
+    @PrePersist
+    void taoNgayTao() {
+        if (ngayTao == null) {
+            ngayTao = LocalDateTime.now();
+        }
+    }
 }

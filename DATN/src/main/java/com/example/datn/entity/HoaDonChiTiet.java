@@ -20,7 +20,7 @@ public class HoaDonChiTiet {
     private HoaDon hoaDon;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "id_ao_chi_tiet", referencedColumnName = "id")
+    @JoinColumn(name = "id_san_pham_chi_tiet", referencedColumnName = "id")
     private SanPhamChiTiet sanPhamChiTiet;
 
     @Column(name = "so_luong")

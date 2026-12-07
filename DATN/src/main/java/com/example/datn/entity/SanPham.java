@@ -12,10 +12,10 @@ public class SanPham {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
 
-    @Column(name = "ma_ao")
+    @Column(name = "ma_san_pham")
     private String maAo;
 
-    @Column(name = "ten_ao")
+    @Column(name = "ten_san_pham")
     private String tenAo;
 
     @ManyToOne(fetch = FetchType.LAZY)

@@ -32,9 +32,9 @@ public interface KhachHangRepository extends JpaRepository<KhachHang, Integer> {
 
     // Số đơn (mọi trạng thái) và tổng chi tiêu (chỉ đơn đã hoàn thành) của từng khách
     @Query(value = """
-            select id_khach_hang as idKhachHang,
-                   count(*) as soDon,
-                   coalesce(sum(case when trang_thai = :done then tong_tien else 0 end), 0) as tongChiTieu
+            select id_khach_hang as "idKhachHang",
+                   count(*) as "soDon",
+                   coalesce(sum(case when trang_thai = :done then tong_tien else 0 end), 0) as "tongChiTieu"
             from Hoa_don
             where id_khach_hang is not null
             group by id_khach_hang
@@ -42,11 +42,12 @@ public interface KhachHangRepository extends JpaRepository<KhachHang, Integer> {
     List<ThongKe> thongKe(@Param("done") String done);
 
     @Query(value = """
-            select top 5 ma_hoa_don as maHoaDon, ngay_tao as ngayTao,
-                   tong_tien as tongTien, trang_thai as trangThai
+            select ma_hoa_don as "maHoaDon", ngay_tao as "ngayTao",
+                   tong_tien as "tongTien", trang_thai as "trangThai"
             from Hoa_don
             where id_khach_hang = :id
             order by ngay_tao desc, id desc
+            fetch first 5 rows only
             """, nativeQuery = true)
     List<DonGanDay> donGanDay(@Param("id") Integer id);
 

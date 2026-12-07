@@ -15,13 +15,13 @@ public class MauSac {
     @Column(name = "ma_mau", unique = true, nullable = false, length = 20)
     private String maMau;
 
-    @Column(name = "ten_mau", nullable = false, columnDefinition = "NVARCHAR(60)")
+    @Column(name = "ten_mau", nullable = false, length = 60)
     private String tenMau;
 
     @Column(name = "ma_hex", length = 20)
     private String maHex;
 
-    @Column(name = "mo_ta", columnDefinition = "NVARCHAR(255)")
+    @Column(name = "mo_ta", length = 255)
     private String moTa;
 
     @Column(name = "trang_thai")

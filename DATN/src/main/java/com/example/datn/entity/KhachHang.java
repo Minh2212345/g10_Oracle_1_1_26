@@ -34,7 +34,7 @@ public class KhachHang {
     @Column(name = "email")
     private String email;
 
-    @Column(name = "mat_khau")
+    @Column(name = "mat_khach_hang")
     private String matKhau;
 
     @Column(name = "trang_thai")

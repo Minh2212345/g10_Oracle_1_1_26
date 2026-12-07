@@ -16,7 +16,7 @@ public class SanPhamChiTiet {
     private Integer id;
 
     @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "id_ao", referencedColumnName = "id")
+    @JoinColumn(name = "id_san_pham", referencedColumnName = "id")
     private SanPham sanPham;
 
     @ManyToOne(fetch = FetchType.LAZY)
@@ -35,7 +35,7 @@ public class SanPhamChiTiet {
     @JoinColumn(name = "id_khuyen_mai", referencedColumnName = "id")
     private KhuyenMai khuyenMai;
 
-    @Column(name = "ma_ao_chi_tiet")
+    @Column(name = "ma_san_pham_chi_tiet")
     private String maAoChiTiet;
 
     @Column(name = "gia_ban_ban_dau")

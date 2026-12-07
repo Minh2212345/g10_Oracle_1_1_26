@@ -4,3 +4,9 @@ https://glittery-kataifi-a6f6ad.netlify.app/
 
 powershell -ExecutionPolicy Bypass -File .\scripts\start-tunnel-demo.ps1
 https://glittery-kataifi-a6f6ad.netlify.app/?api=https://xxxx.trycloudflare.com
+
+VNPay info:
+NCB Card: 9704198526191432198
+NGUYEN VAN A
+07/15
+123456

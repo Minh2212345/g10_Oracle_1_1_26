@@ -18,6 +18,10 @@ public class DanhMuc {
     @Column(name = "id", nullable = false)
     private Integer id;
 
+    @ManyToOne(fetch = FetchType.LAZY)
+    @JoinColumn(name = "id_nhom", nullable = false)
+    private NhomSanPham nhomSanPham;
+
     @Column(name = "ma_danh_muc", nullable = false, length = 20)
     private String maDanhMuc;
 

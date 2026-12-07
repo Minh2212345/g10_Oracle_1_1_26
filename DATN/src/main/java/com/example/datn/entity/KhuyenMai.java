@@ -1,5 +1,6 @@
 package com.example.datn.entity;
 
+import com.example.datn.config.IsoLocalDateStringConverter;
 import jakarta.persistence.*;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
@@ -37,9 +38,11 @@ public class KhuyenMai {
     @Column(name = "so_tien_giam", nullable = false, precision = 18, scale = 2)
     private BigDecimal soTienGiam;
 
+    @Convert(converter = IsoLocalDateStringConverter.class)
     @Column(name = "ngay_bat_dau", nullable = false)
     private LocalDate ngayBatDau;
 
+    @Convert(converter = IsoLocalDateStringConverter.class)
     @Column(name = "ngay_ket_thuc", nullable = false)
     private LocalDate ngayKetThuc;
 
